@@ -1,0 +1,29 @@
+# SoakLab
+
+Open software that makes **Tenstorrent cards work on Windows**: the driver, a math library, and Windows ports of Tenstorrent's own tools.
+
+"Soak" is for the soak test, the long test that finds hidden faults. We think fast computing should be open to everyone, so everything below is free and open source.
+
+## Start here
+
+1. Install the driver: [tt-wind](https://github.com/SoakLab/tt-wind)
+2. Pick what you need:
+
+| You want to | Use |
+|---|---|
+| Speed up NumPy, SciPy, R, C or Fortran programs with large matrices | [tt-winblas](https://github.com/SoakLab/tt-winblas), BLAS and LAPACK on the card |
+| Run PyTorch, JAX or ONNX models | [tt-forge](https://github.com/SoakLab/tt-forge) |
+| Write your own programs for the card in Python | [TT-NN](https://github.com/SoakLab/tt-metal) or [tt-lang](https://github.com/SoakLab/tt-lang) |
+| Look inside the card and find faults | [tt-exalens](https://github.com/SoakLab/tt-exalens) |
+
+Tested on Windows 11 with one Blackhole p150a card. If you have a p100 or p150b, we would like to hear how it goes.
+
+## Questions and problems
+
+Please open an issue in the repository it is about, in English or Korean.
+
+SoakLab is a community project. It is not made or supported by Tenstorrent.
+
+---
+
+**한국어:** Tenstorrent 카드를 윈도우에서 쓸 수 있게 하는 공개 소프트웨어를 만듭니다. [드라이버](https://github.com/SoakLab/tt-wind/blob/p100-p150/README.ko.md)부터 설치하고, 위 표에서 필요한 것을 고르세요. 저장소마다 한국어 안내가 있습니다. 묻고 싶은 것이나 문제는 해당 저장소의 이슈에 남겨 주세요.
